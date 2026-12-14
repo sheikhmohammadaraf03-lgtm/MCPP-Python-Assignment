@@ -1,0 +1,4 @@
+NAME: Mohammed Araf
+ISN: MT26IC010
+ROLL NO: B43
+SECTION: B
